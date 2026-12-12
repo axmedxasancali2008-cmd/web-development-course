@@ -195,9 +195,10 @@
 //     i++
 // } while (i<=20);
 
-let Password;
-do {
-    Password= prompt("Enter your password")
-    console.log("Your selected option", choice)
-} while(choice!=4);
-console.log("Good night")
+// let Password;
+// let choice;
+// do {
+//     Password= prompt("Enter your password")
+//     console.log("Your selected option", choice)
+// } while(choice!=4);
+// console.log("Good night")
