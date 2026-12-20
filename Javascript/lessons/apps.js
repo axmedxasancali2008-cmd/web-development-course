@@ -202,3 +202,336 @@
 //     console.log("Your selected option", choice)
 // } while(choice!=4);
 // console.log("Good night")
+
+// let roomNumber=3;
+// function myClass(){
+  
+//   console.log("your roomNumber is: " + roomNumber)
+//   console.log(roomNumber)
+// };
+
+// myClass();
+// console.log(roomNumber)
+
+// function shout(text){
+//   return text.toUpperCase();
+// }
+
+// let yell=shout;
+// console.log(yell("hello"))
+// console.log(shout("hello"))
+
+
+// function sayHello(){
+//   console.log("Hello")
+// }
+
+// function salaan(sayHello){
+//   console.log("We are greating")
+//   sayHello()
+// }
+
+// salaan(sayHello)
+
+
+// function serve (type){
+//   console.log("Coffee " + type + " is served")
+// }
+
+// function makeCoffee(type, callback){
+//   console.log("Making coffee...")
+//   callback(type)
+// }
+
+// makeCoffee(("coppucino"),serve)
+
+// let number;
+// let saving = 0;
+
+// do {
+//     number = Number(prompt("Add money to your saving acount"));
+//     console.log("You Added: " + number)
+//     saving = saving + number;
+// } while (number !== 0);
+
+// console.log("total money in your acount is:", saving);
+
+// let found=false;
+// let subjects=["JS", "PY" , "HTML", "CSS", "MATH"]
+// let target="CsS";
+// for(let i=0; i<subjects.length; i++){
+//   if(subjects[i]===target){
+//     console.log("found the target", target, "At index", i)
+//     found=true;
+//     break;
+//   }
+// }
+
+// if(!found){
+//   console.log("Target not found")
+// }
+
+// for (let i=1; i<=10; i++){
+//   if(i==3){
+//     continue;
+//   }
+//   console.log(i)
+// }
+
+// for (let i=1; i<=10; i++){
+//   if(i%2!==1){
+//     continue;
+//   }
+//   console.log(i)
+// }
+// let marks=prompt("Enter you marks")
+// if (marks>=50){
+//   console.log("Passed")
+// } else {
+//   console.log("fail")
+// }
+
+// marks>=50? console.log("passed"): console.log("fail")
+
+// for(let i=1; i<5; i++){
+//   console.log("hello")
+
+// }
+
+// function doTwice(times,action){
+//   for(let i=1; i<=times; i++){
+//     action(i);
+
+//   }
+// }
+
+// doTwice(3,function(i){
+//   console.log("Attempt Number "+i)
+// })
+
+// function checkAge(age,onAdult, onMinor){
+//   if(age>=18){
+//     onAdult();
+//   }
+//   else{
+//     onMinor();
+//   }
+// }
+
+
+// function onAdult (){
+//   console.log("Congratulations: welcome to join us")
+// }
+
+// function onMinor (){
+//   console.log("Sorry: you are young, you are not allowed")
+// }
+
+// checkAge(11,onAdult,onMinor)
+// checkAge(20,onAdult,onMinor)
+
+// setTimeout(()=> {
+//   console.log("Ahmed Hassan Ali")
+// }, 4000);
+
+
+// let square1=function(n){
+//   return n*n
+
+// }
+
+
+// let square2=(n)=>{
+//   return n*n
+// }
+
+
+// let square3= n=> n*n;
+
+
+// console.log(square3(6))
+// console.log(square2(5))
+// console.log(square1(4))
+
+// let marks=Number(prompt("Enter the marks (1-100)"));
+// while(marks<0 || marks>100){
+//   marks=Number(prompt("Invalid mark, please try again"))
+// }
+// console.log("Your marks: ",marks)
+
+// while loop
+// let i=10;
+// while(i<=5){
+//   console.log("Hello from while")
+//   i++
+// }
+
+
+
+// let age;
+// do {
+//   age=Number(prompt("Enter the age(1-100)"))
+// } while (age<1 || age>100);
+// console.log("Your age is : ", age)
+
+
+// let i=-5;
+// while(i>=10){
+//   console.log(i)
+//   i++;
+// }
+
+// let month=0;
+// let saving=0;
+// while(saving<500){
+//   saving=saving+100;
+//   month++;
+//   console.log("Month ", month, saving+"dollars" )
+// }
+
+
+
+
+
+
+
+
+
+// let mark=Number(prompt("Enter a mark (1-100)"))
+// while (mark<0 || mark>100){
+//   mark=Number(prompt("invalid mark, Enter (0-1000"))
+// }
+// console.log("Your marks: ", mark)
+
+// let i=1;
+// while(i<=5){
+//   console.log(i)
+
+// }
+
+// let i = 10;
+// while (i <= 5) {
+//     console.log("hhhhh");
+//     i++;
+// }
+
+// let i = 10;
+// do {
+//     console.log("Hello from do...while");
+//     i++;
+// } while (i <= 5);
+
+// let sum = 0;
+// let number;
+// do {
+//     number = Number(prompt("Enter a number (0 to stop):"));
+//     sum += number;
+// } while (number !== 0);
+// console.log("The sum of the numbers is:", sum);
+
+//for loop
+// for(let i=1; i<=10; i++){
+//     console.log(i)
+// }
+
+// while loop
+// let guestNumber=prompt("Guest Number between 1-10")
+// while(guestNumber!=7){
+//     guestNumber=prompt("Try again, Guest Number between 1-10")
+// } 
+// console.log("Congratulations, you passed")
+
+// do.while loop
+// do{
+//     choice=prompt("==Menu==\n 1. view course\n 2. view attendance\n 3. view schedule\n 4. Exit")
+//     console.log("you choosed option", choice)
+// } while(choice!=4)
+//     console.log("Macsalaama")
+
+// for(let i=1; i<=10; i++){
+//     if(i%2!==0){
+//         continue;
+//     }
+//     console.log(i)
+// }
+
+// let marks = [50, 75, -10, 88, 100, 120];
+// for(let i=0; i<=marks.length; i++){
+//     if (marks[i]<0 || marks[i]>100){
+//         continue;
+//     }
+//     console.log("Valid marks : ", marks[i])
+// }
+
+// let password = "12345";
+// let guess = "";
+// while (guess !== password) {
+//     guess = prompt("Enter your password:");
+//     console.log("Incorrect password. Try again.");
+//      if (guess === password) {
+//         console.log("Access granted.");
+//         break;
+//     }
+// }
+
+// let values = [5, -2, 8, 0, 12, -7, 15];
+// let total=0;
+// for(let i=0; i<values.length; i++){
+//     if(values[i]<=0){
+//         continue;
+//     }
+//     total=total+values[i]
+// }
+// console.log("Sum of positive numbers is: ", total)
+
+
+//for loop
+// for(let i=1; i<=10; i++){
+//     console.log(i)
+// }
+
+// while loop
+// let guestNumber=prompt("guest number between 1-10")
+// while(guestNumber!=7){
+//     guestNumber=prompt("Try again, guest number between 1-10")
+// } 
+// console.log("congrats, You passed")
+
+
+// // do..while loop
+// let choice;
+// do{
+//    choice=prompt("--menu--\n 1. View exams\n 2. View attendance\n 3. View schedule \n 4.Exit")
+//     console.log("You selected option", choice)
+// } while(choice!=4)
+//     console.log("Macsalaama");
+
+
+for(let i=1; i<=10; i++){
+    if(i%2!==0){
+        continue;
+    }
+    console.log(i)
+}
+
+
+
+// let marks = [50, 75, -10, 88, 100, 120];
+// for(let i=0; i<marks.length; i++){
+//     if(marks[i]<0 || marks[i]>100){
+//         continue;
+//     }
+//     console.log(marks[i])
+// }
+
+
+// let sum=0;
+// let values = [5, -2, 8, 0, 12, -7, 15];
+// for(let i=0; i<values.length; i++){
+//     if(values[i]<=0){
+//         continue;
+//     }
+//    sum=sum+values[i];
+// }
+
+//  console.log("Sum of positive numbers is: ",sum )
