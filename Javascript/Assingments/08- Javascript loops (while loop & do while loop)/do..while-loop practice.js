@@ -9,7 +9,6 @@ console.log("=============")
 
 // Write a do...while loop that prints numbers from 10 down to 1.
 let k = 10;
-
 do {
     console.log(k);
     k--;
@@ -26,11 +25,11 @@ do{
 console.log("=============")
 
 //Write a program that asks the user to enter a number between 1 and 10 and keeps asking until the number is valid.
-// let validNumber= Number(prompt("Enter a number between 1-10"))
-// do{
-//   validNumber= Number(prompt("Enter a number between 1-10"))
-// } while(validNumber<0 || validNumber>10)
-// console.log("Acces granted");
+let validNumber= Number(prompt("Enter a number between 1-10"))
+do{
+  validNumber= Number(prompt("Enter a number between 1-10"))
+} while(validNumber<0 || validNumber>10)
+console.log("Acces granted");
 
 console.log("=============")
 
